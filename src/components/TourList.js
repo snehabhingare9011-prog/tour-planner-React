@@ -5,6 +5,10 @@ function TourList(props){
     
     console.log("inside my tourList",props);
     const tour=props.tour;
+
+    function clickHandler(){
+        props.filterTour(tour.id);
+    }
     return (
         <div>
             <img src={tour.image} alt={tour.name}></img>
@@ -22,7 +26,7 @@ function TourList(props){
                     }
                 </button>
             </p>
-            <button>Not Interested</button>
+            <button onClick={clickHandler}>Not Interested</button>
         </div>
     )
  }
