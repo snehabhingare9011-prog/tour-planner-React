@@ -5,7 +5,7 @@ function App() {
   console.log("data inside app",data);
 
   return (
-    <div>
+    <div className="min-h-screen bg-gray-100">
       <Heading></Heading>
       <Tours data={data}/>
      

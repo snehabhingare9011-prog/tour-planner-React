@@ -5,7 +5,7 @@ import NoTour from "./NoTour";
 const Tours=(props)=>{
     const[data,setData]=useState(props.data);
    
-    console.log("inside my tour component",props.data);
+    console.log("inside my tour component");
 
     function filterTour(id){
 
@@ -13,9 +13,10 @@ const Tours=(props)=>{
 
 
     }
-    
+   
+ 
     return (
-        <div>
+            <div className="mx-auto flex max-w-7xl flex-wrap justify-center gap-8 p-8">
 
             {
                 data.length===0?(<NoTour setData={setData} data={props.data}/>):(data.map((tour)=>{
@@ -25,10 +26,9 @@ const Tours=(props)=>{
                 
             }
 
-
-
         </div>
     )
 }
 
 export default Tours;
+
